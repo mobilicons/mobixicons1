@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mobixicons</string>
+    <string name="welcome">به موبیکس آیکونز خوش آمدید</string>
+    <string name="create_icon">ساخت آیکون جدید</string>
+    <string name="my_icons">آیکون‌های من</string>
+    <string name="settings">تنظیمات</string>
+</resources>
